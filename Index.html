@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Albert Einstein — Personal Site</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Albert Einstein personal website with papers, images, hobbies, and blog." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="brand">
+          <h1 class="name">Albert Einstein</h1>
+          <p class="quote">"Life is like a bicycle. To keep balance you must keep moving"</p>
+        </div>
+        <nav class="nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#papers">Papers</a>
+          <a href="#hobbies">Hobbies</a>
+          <a href="#images">Images</a>
+          <a href="#blog">Blog</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <figure class="hero-media">
+          <img src="images/einstein-tongue.jpg" alt="Albert Einstein with tongue out" />
+        </figure>
+        <div class="hero-desc">
+          <h2 class="visually-hidden">About</h2>
+          <p class="desc">
+            On his 72nd birthday, Einstein playfully stuck out his tongue at photographers when asked to smile. This iconic image captures his whimsical spirit and enduring legacy in science and popular culture.
+          </p>
+        </div>
+      </section>
+
+      <main id="main">
+        <section id="about" class="about section">
+          <div class="about-text">
+            <h2>About</h2>
+            <p>
+              Albert Einstien was a theorical physicist who is most famously known for developing the theory of relitivity. You may also know the e = mc^2, in which he founded. He was born in gernmany in 1879 and passed away in 1955.
+            </p>
+          </div>
+          <aside class="good-things">
+            <h3>Good Things</h3>
+            <ul class="bullets">
+              <li>Developed the theory of relativity</li>
+              <li>E = mc^2</li>
+              <li>Contributed foundational ideas to quantum theory</li>
+            </ul>
+          </aside>
+        </section>
+
+        <section id="papers" class="papers section">
+          <h2>Papers</h2>
+
+          <div class="papers-group">
+            <h3>Notable Papers</h3>
+            <div id="notable-papers" class="cards-grid" aria-live="polite"></div>
+          </div>
+
+          <div class="papers-group">
+            <div id="more-papers" class="cards-grid" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <section id="hobbies" class="hobbies section">
+          <h2>Hobbies</h2>
+          <div class="hobbies-grid">
+            <article class="hobbie"><p>Enjoys music and is good with the violin.</p></article>
+            <article class="hobbie"><p>Loves puzzles and mathematics.</p></article>
+            <article class="hobbie"><p>Loves to Sail.</p></article>
+          </div>
+        </section>
+
+        <section id="images" class="images section">
+          <h2>Image Collection</h2>
+          <div class="gallery-grid">
+            <figure class="thumb"><img src="images/ll.jpeg" alt="Picture 1" /></figure>
+            <figure class="thumb"><img src="images/num2.jpeg" alt="Picture 2" /></figure>
+            <figure class="thumb"><img src="images/num3.jpeg" alt="Picture 3" /></figure>
+            <figure class="thumb"><img src="images/images.jpeg" alt="Picture 4" /></figure>
+          </div>
+        </section>
+
+        <section id="blog" class="blog section">
+          <h2>Blog</h2>
+          <article class="post">
+            <h3>Blog Entry #2</h3>
+            <p>
+              They say time is relative, but I find that my alarm clock is always absolute.
+            </p>
+          </article>
+          <article class="post">
+            <h3>Blog Entry #1</h3>
+            <p>
+              A student came up to me and apologized for being late to class. I told him, dont worry yourself, time is relative.
+            </p>
+          </article>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <small>&copy; <span id="year"></span> Albert Einstein</small>
+      </footer>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
